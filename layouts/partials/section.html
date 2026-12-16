@@ -1,0 +1,28 @@
+{{/* Context: a section page (content/<name>/_index.md). Reads its params:
+     date_format (Go layout), publisher_in_body (bool),
+     columns (list of 3 relative widths: title/citation, summary, tags).
+     Sub-folders with their own _index.md become headed groups, ordered by weight;
+     empty groups are hidden. */}}
+{{ $dateFormat := .Params.date_format | default "2006" }}
+{{ $pubInBody := .Params.publisher_in_body | default false }}
+{{ $colList := .Params.columns | default (slice 1 1 1) }}
+{{ $tpl := slice }}
+{{ range $colList }}{{ $tpl = $tpl | append (printf "minmax(0,%vfr)" .) }}{{ end }}
+{{ $cols := delimit $tpl " " | safeCSS }}
+<section class="section" id="{{ .Section }}" data-section="{{ .Section }}">
+  <h2 class="section__title">{{ .Title }}</h2>
+
+  {{ with .RegularPages }}
+    {{ partial "entries.html" (dict "pages" . "cols" $cols "dateFormat" $dateFormat "pubInBody" $pubInBody) }}
+  {{ end }}
+
+  {{ range .Sections.ByWeight }}
+    {{ $group := . }}
+    {{ with $group.RegularPages }}
+    <div class="group" id="{{ urlize $group.Title }}">
+      <h3 class="group__title">{{ $group.Title }}</h3>
+      {{ partial "entries.html" (dict "pages" . "cols" $cols "dateFormat" $dateFormat "pubInBody" $pubInBody) }}
+    </div>
+    {{ end }}
+  {{ end }}
+</section>

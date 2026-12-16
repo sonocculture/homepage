@@ -1,0 +1,29 @@
+<header class="masthead">
+  {{ if .IsHome }}
+  <h1 class="masthead__name"><a href="{{ "/" | relURL }}">{{ site.Title }}</a></h1>
+  {{ else }}
+  <p class="masthead__name"><a href="{{ "/" | relURL }}">{{ site.Title }}</a></p>
+  {{ end }}
+
+  <div class="masthead__side">
+    <nav class="masthead__nav" aria-label="Site">
+      {{ with site.GetPage "/about" }}<a href="{{ .RelPermalink }}">about</a><span aria-hidden="true"> | </span>{{ end }}<a href="mailto:{{ site.Params.email }}">email</a>
+    </nav>
+    <div class="masthead__tagline">
+      {{ range site.Params.tagline }}<p>{{ . }}</p>{{ end }}
+    </div>
+  </div>
+
+  {{ if .IsHome }}
+  <nav class="filter" aria-label="Filter entries">
+    <span class="filter__label">Show:</span>
+    <a href="#" data-filter="all" aria-current="true">All</a>
+    {{ range site.Params.sections }}
+      {{ with site.GetPage (printf "/%s" .) }}
+        <span aria-hidden="true">|</span>
+        <a href="#{{ .Section }}" data-filter="{{ .Section }}">{{ .Title }}</a>
+      {{ end }}
+    {{ end }}
+  </nav>
+  {{ end }}
+</header>

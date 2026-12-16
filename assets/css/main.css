@@ -1,0 +1,134 @@
+/* Fonts: swap these two variables for your own typefaces.
+   To self-host, drop .woff2 files in static/fonts/ and add @font-face rules. */
+:root {
+  color-scheme: dark;
+  --bg: #1f1f1f;
+  --fg: #dcdad4;
+  --fg-dim: #96948f;
+  --rule: #4a4a4a;
+  --serif: "Quattrocento", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --gutter: 20px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { background: var(--bg); }
+body {
+  margin: 0;
+  padding: 0 var(--gutter);
+  color: var(--fg);
+  font: 1.0625rem/1.4 var(--serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+p { margin: 0; }
+img { display: block; max-width: 100%; height: auto; }
+
+/* ---- masthead ---- */
+.masthead {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 1.1rem;
+  padding-top: 1.25rem;
+}
+.masthead__name {
+  margin: 0;
+  font-size: clamp(2.75rem, 6vw, 4.5rem);
+  font-weight: 300;
+  line-height: 1.05;
+}
+.masthead__name a { text-decoration: none; }
+.masthead__side {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: .5rem;
+}
+.masthead__tagline { text-align: right; }
+.masthead__tagline p + p { margin-top: .9rem; }
+
+.filter {
+  grid-column: 2;
+  margin-top: 5.5rem;
+  margin-bottom: 1.25rem;
+  font: .95rem/1.4 var(--mono);
+  color: var(--fg-dim);
+  text-transform: uppercase;
+}
+.filter a { text-decoration: none; }
+.filter a:hover, .filter a[aria-current="true"] { color: var(--fg); }
+.filter a[aria-current="true"] { text-decoration: underline; }
+
+/* ---- sections ---- */
+.section { border-top: 1px solid var(--rule); }
+.section__title {
+  margin: 1.5rem 0 1.75rem;
+  font-size: 2.25rem;
+  font-weight: 300;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--fg);
+}
+
+.entries { list-style: none; margin: 0; padding: 0; }
+
+.group { margin-top: 2.5rem; }
+.group:first-of-type { margin-top: 1rem; }
+.group__title {
+  margin: 0 0 .85rem;
+  font: .95rem/1.4 var(--mono);
+  font-weight: 400;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: var(--cols, repeat(3, minmax(0, 1fr)));
+  column-gap: 1.1rem;
+  padding: .55rem 0 2.25rem;
+  border-top: 1px solid var(--rule);
+}
+.entry__date {
+  display: block;
+  color: var(--fg-dim);
+  font-variant-numeric: tabular-nums;
+}
+.entry__body > * + * { margin-top: .75rem; }
+.entry__label { font-weight: 700; }
+.entry__tags {
+  font: .95rem/1.35 var(--mono);
+  color: var(--fg-dim);
+  overflow-wrap: anywhere;
+}
+
+/* ---- about / prose ---- */
+.page { border-top: 1px solid var(--rule); margin-top: 3rem; }
+.prose { max-width: 62ch; padding-bottom: 3rem; line-height: 1.5; }
+.prose > * + * { margin-top: 1em; }
+
+/* ---- footer ---- */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1.5rem 0 2rem;
+  color: var(--fg-dim);
+}
+.footer nav { display: flex; gap: 1.1rem; }
+.footer__top { text-decoration: none; font-size: 1.4rem; line-height: 1; }
+
+/* ---- narrow screens ---- */
+@media (max-width: 56rem) {
+  .masthead { grid-template-columns: 1fr; row-gap: 1.25rem; }
+  .masthead__side { padding-top: 0; }
+  .filter { grid-column: 1; margin-top: 2rem; }
+  .entry, 

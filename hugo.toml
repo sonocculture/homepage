@@ -1,0 +1,23 @@
+baseURL = "https://sonocculture.com/"
+title = "Tobias Ewé"
+
+# No blog, no tag/category archive pages, no RSS.
+disableKinds = ["taxonomy", "term", "RSS"]
+# Enables upcoming entries with a future date.
+buildFuture = true
+
+[params]
+  tagline = [
+    "media theorist and sound art historian",
+    "unductive reasoning | sonocculture | synthetic listening",
+  ]
+  email = "tew@uwo.ca"
+  
+  sections = ["writing", "talks", "practice"]
+  
+  # Bold label above each row's tag list. Set to "" to hide it.
+  categoryLabel = "Category"
+
+  [[params.links]]
+    name = "Bluesky"
+    url = "https://bsky.app/profile/sonocculture.com"

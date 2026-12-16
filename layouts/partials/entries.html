@@ -1,0 +1,6 @@
+{{/* dict: pages, cols, dateFormat, pubInBody */}}
+<ol class="entries" style="--cols: {{ .cols }}">
+  {{ range .pages.ByDate.Reverse }}
+    {{ partial "entry.html" (dict "page" . "dateFormat" $.dateFormat "pubInBody" $.pubInBody) }}
+  {{ end }}
+</ol>

@@ -1,0 +1,26 @@
+{{ $p := .page }}
+{{ $pub := $p.Params.publisher }}
+<li class="entry">
+  <div class="entry__head">
+    <p class="entry__cite">
+      {{- with $p.Params.link }}<a href="{{ . }}">{{ $p.Title | markdownify }}</a>{{ else }}{{ $p.Title | markdownify }}{{ end -}}
+      {{- if and $pub (not .pubInBody) }} {{ $pub | markdownify }}{{ end -}}
+    </p>
+    <time class="entry__date" datetime="{{ $p.Date.Format "2006-01-02" }}">{{ with $p.Params.date_label }}{{ . }}{{ else }}{{ $p.Date.Format .dateFormat }}{{ end }}</time>
+  </div>
+
+  <div class="entry__body">
+    {{ if and $pub .pubInBody }}<p>{{ $pub | markdownify }}</p>{{ end }}
+    {{ with $p.Params.summary }}{{ . | markdownify }}{{ end }}
+  </div>
+
+  <div class="entry__meta">
+    {{ $items := slice }}
+    {{ with $p.Params.category }}{{ $items = $items | append . }}{{ end }}
+    {{ with $p.Params.tags }}{{ $items = $items | append . }}{{ end }}
+    {{ with $items }}
+    {{ with site.Params.categoryLabel }}<p class="entry__label">{{ . }}</p>{{ end }}
+    <p class="entry__tags">{{ delimit . ", " }}</p>
+    {{ end }}
+  </div>
+</li>

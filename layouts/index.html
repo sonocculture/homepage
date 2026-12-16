@@ -1,0 +1,9 @@
+{{ define "main" }}
+<main>
+  {{ range site.Params.sections }}
+    {{ with site.GetPage (printf "/%s" .) }}
+      {{ partial "section.html" . }}
+    {{ end }}
+  {{ end }}
+</main>
+{{ end }}
