@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/talks/_index.md",
+                "file": "content/writing/_index.md",
                 "mode": "source",
                 "source": false
               },
@@ -219,8 +219,15 @@
   },
   "active": "57e6e1bb158df3f8",
   "lastOpenFiles": [
-    "content/practice/compositions/implausible-music.md",
+    "public/css/main.min.5e162b1803ba325b38c80b30452f43fa4615cf147dc763d04f80054b9d651241.css",
+    "public/css/main.min.add49672e255ca9a4d2ee5c3b50df996d37ca5f5d044644252dba358ad684833.css",
+    "content/practice/_index.md",
     "content/talks/_index.md",
+    "public/css/main.min.c7d5c17e5696498c60eda0efa5be66c56c5026f8a7a728e7df2f9b5e52d8095c.css",
+    "public/css/main.min.f1b9cbe11a1361352ce5975da55da7565d2300003a9014a8827b1633c3845b69.css",
+    "public/css/main.min.e4bb19643586fb223aa06264275f203befdc3d0b9ae4542110d50d9a740c6426.css",
+    "public/css/main.min.aed080f1d5ebce7bd8f4980eec72d7c6ee9b288a050c6c5ab26567ae68046eb7.css",
+    "content/practice/compositions/implausible-music.md",
     "content/writing/_index.md",
     "content/practice/workshops/organizing-images-and-metadata-in-tropy.md",
     "content/practice/sonic-fictions/twenty-questions.md",
@@ -233,7 +240,6 @@
     "content/practice/sonic-fictions/_index.md",
     "content/practice/workshops",
     "content/practice/performances/_index.md",
-    "content/practice/_index.md",
     "content/writing/book-chapters/_index.md",
     "content/practice/sonic-fictions",
     "content/practice/compositions/_index.md",
@@ -247,7 +253,6 @@
     "archetypes/default.md",
     "content/writing/translations/xenofeminisme-en-politik-for-fremmedgørelse.md",
     "archetypes/writing.md",
-    "archetypes/practice.md",
-    "archetypes/talks.md"
+    "archetypes/practice.md"
   ]
 }
