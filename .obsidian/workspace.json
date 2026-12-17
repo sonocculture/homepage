@@ -13,30 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "content/practice/compositions/implausible-music.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "implausible-music"
             }
           },
           {
-            "id": "3e6e33c39148853f",
+            "id": "66589566e26b08f7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/home/ewe/Computer/80-89 software/43 websites/Hugo sites/Claude output.md",
+                "file": "content/practice/workshops/punch-card-loops.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Claude output"
+              "title": "punch-card-loops"
+            }
+          },
+          {
+            "id": "57e6e1bb158df3f8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/talks/_index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_index"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -203,23 +217,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "3e6e33c39148853f",
+  "active": "57e6e1bb158df3f8",
   "lastOpenFiles": [
-    "file:/home/ewe/Computer/80-89 software/43 websites/Hugo sites/README.md",
+    "content/practice/compositions/implausible-music.md",
+    "content/talks/_index.md",
+    "content/writing/_index.md",
+    "content/practice/workshops/organizing-images-and-metadata-in-tropy.md",
+    "content/practice/sonic-fictions/twenty-questions.md",
+    "content/practice/sonic-fictions/the-heat-death-of-the-nonsense-verse.md",
+    "content/practice/compositions/synthetic-listening-album.md",
+    "content/practice/workshops/punch-card-loops.md",
+    "content/practice/performances/sonoccultures.md",
+    "content/practice/performances/daemon-pitches.md",
+    "content/practice/workshops/_index.md",
+    "content/practice/sonic-fictions/_index.md",
+    "content/practice/workshops",
+    "content/practice/performances/_index.md",
+    "content/practice/_index.md",
+    "content/writing/book-chapters/_index.md",
+    "content/practice/sonic-fictions",
+    "content/practice/compositions/_index.md",
+    "content/practice/performances",
+    "content/writing/interviews/_index.md",
+    "content/practice/compositions",
     "file:/home/ewe/Computer/80-89 software/43 websites/Hugo sites/Claude output.md",
+    "file:/home/ewe/Computer/80-89 software/43 websites/Hugo sites/README.md",
     "README.md",
     "content/about.md",
-    "content/writing/_index.md",
     "archetypes/default.md",
     "content/writing/translations/xenofeminisme-en-politik-for-fremmedgørelse.md",
     "archetypes/writing.md",
     "archetypes/practice.md",
-    "archetypes/talks.md",
-    "content/writing/reviews/the-future-of-festivals.md",
-    "content/writing/reviews/det-digitale-hukommelsestab.md",
-    "content/writing/reviews/digital-amnesia.md",
-    "content/writing/reviews/flygtige-frekvenser.md",
-    "content/writing/reviews/reparatoeren-fortaeller-maskinmusikkens-historie.md",
-    "content/writing/translations/_index.md"
+    "archetypes/talks.md"
   ]
 }

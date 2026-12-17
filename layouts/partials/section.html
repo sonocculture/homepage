@@ -5,7 +5,7 @@
      empty groups are hidden. */}}
 {{ $dateFormat := .Params.date_format | default "2006" }}
 {{ $pubInBody := .Params.publisher_in_body | default false }}
-{{ $colList := .Params.columns | default (slice 1 1 1) }}
+{{ $colList := .Params.columns | default (slice 1 1) }}
 {{ $tpl := slice }}
 {{ range $colList }}{{ $tpl = $tpl | append (printf "minmax(0,%vfr)" .) }}{{ end }}
 {{ $cols := delimit $tpl " " | safeCSS }}

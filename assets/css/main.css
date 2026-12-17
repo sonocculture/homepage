@@ -90,7 +90,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 .entry {
   display: grid;
-  grid-template-columns: var(--cols, repeat(3, minmax(0, 1fr)));
+  grid-template-columns: var(--cols, repeat(2, minmax(0, 1fr)));
   column-gap: 1.1rem;
   padding: .55rem 0 2.25rem;
   border-top: 1px solid var(--rule);
@@ -131,4 +131,6 @@ img { display: block; max-width: 100%; height: auto; }
   .masthead { grid-template-columns: 1fr; row-gap: 1.25rem; }
   .masthead__side { padding-top: 0; }
   .filter { grid-column: 1; margin-top: 2rem; }
-  .entry, 
+  .entry { grid-template-columns: 1fr; row-gap: .75rem; padding-bottom: 2.25rem; }
+.footer { flex-wrap: wrap; }
+}
